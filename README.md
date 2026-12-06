@@ -5,6 +5,6 @@ Página web de Pausadoro, un temporizador Pomodoro para Android donde la pausa i
 - Portada: `index.html`
 - Política de privacidad: `privacidad.html`
 
-Publicada con GitHub Pages en https://jademajestyx.github.io/pausadoro/
+Publicada con GitHub Pages en https://pausadoro.jademajesty.tech/
 
 Las fuentes Anybody y Figtree se distribuyen bajo la SIL Open Font License (ver `assets/licenses/`).
